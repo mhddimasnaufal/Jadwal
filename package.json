@@ -1,0 +1,23 @@
+{
+  "name": "jadwal-kuliah-trpl3",
+  "version": "1.0.0",
+  "description": "Website jadwal kuliah TRPL-3 dengan alarm dan notifikasi",
+  "main": "index.php",
+  "scripts": {
+    "dev": "php -S localhost:8000",
+    "start": "php -S localhost:8000",
+    "build": "echo 'Build complete'"
+  },
+  "keywords": [
+    "jadwal",
+    "kuliah", 
+    "alarm",
+    "php",
+    "javascript",
+    "responsive"
+  ],
+  "author": "TRPL-3 Student",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
